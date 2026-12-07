@@ -40,6 +40,8 @@
 #middle-callout-wrapper {
   float: right;
   min-width: 33%;
+  position: relative;
+  z-index: 1;
 }
 
 #middle-callout-wrapper .flag-favorite-resource {
